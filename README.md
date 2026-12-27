@@ -304,7 +304,7 @@ python -m unittest discover tests
 
 ---
 
-## Scalability to 500+ Influencers
+## Scalability to 600+ Influencers
 
 The architecture is built for horizontal scale:
 - **Asynchronous Scraping**: `BaseDiscoverySource` interface can be backed by `aiohttp` or Playwright for high-concurrency collection.
